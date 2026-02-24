@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Bootstrap </title>
+	<link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.min.css">
+</head>
+<body>
+	
+	<nav class="navbar navbar-dark bg-dark navbar-expand-md px-3  d-flex 
+	            justify-content-between">
+		<!-- <div class="container"> -->
+			<a href="#" class="navbar-brand text-white h2">Front-End Blog</a>
+
+			<button class="navbar-toggler" type="button" 
+								data-bs-toggle="collapse" 
+								data-bs-target="#main-menu" 
+								aria-controls="navbarText"
+								aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon text-white"></span>
+			</button>
+
+			<div class="collapse navbar-collapse " id="main-menu">
+				<ul class="navbar-nav  ms-auto d-flex justify-content-end">
+					<li class="nav-item"><a href="#" class="nav-link text-white">Ми вивчаємо</a></li>
+					<li class="nav-item"><a href="#" class="nav-link text-white">Питання</a></li>
+					<li class="nav-item"><a href="#" class="nav-link text-white">Відповіді</a></li>
+				</ul>
+			</div>
+		<!-- </div> -->
+	</nav>
+
+	<!-- HERO Section -->
+	 <section class="d-flex bg-dark">
+		<div class="container d-flex flex-column flex-md-row">
+			<div class="text-light mt-5 mb-3 me-3">
+				<h1>FrontEnd Developer Blog</h1>
+				<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quas eligendi commodi esse aspernatur excepturi a est laboriosam quos quia omnis. Assumenda tempore at nesciunt consectetur facilis dolores impedit iure architecto.</p>
+			</div>
+			<div class="p-0 mx-auto mt-5 mb-3">
+				<img src="/img/showcase.jpg" alt="web dev pal" class="img-fluid d-block p-0  mx-auto d-flex ">
+			</div>
+		</div>
+		
+  </section>
+
+	<section>
+		<div class="container">
+			<div class="row text-center gx-3 justify-content-md-around">
+					<div class="card col-md-3 my-5 col-12 ">
+						<div class="card-body d-flex flex-column">
+							<div class="h1">
+								<i class="bi bi-filetype-html"></i>
+							</div>
+							<h3 class="card-title">HTML верстка</h3>
+							<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo reprehenderit rerum aut!</p>
+						</div>
+					</div>
+					<div class="card col-md-3 my-5 col-12">
+						<div class="card-body">
+							<div class="h1">
+								<i class="bi bi-filetype-html"></i>
+							</div>
+							<h3 class="card-title">СSS стилізація</h3>
+							<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo reprehenderit rerum aut!</p>
+						</div></div>
+					<div class="card col-md-3 my-5 col-12">
+						<div class="card-body">
+							<div class="h1">
+								<i class="bi bi-filetype-html"></i>
+							</div>
+							<h3 class="card-title">JS scripts</h3>
+							<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo reprehenderit rerum aut!</p>
+						</div>
+					</div>
+			</div>
+		</div>
+		
+	</section>
+	
+	<script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
